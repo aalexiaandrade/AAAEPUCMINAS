@@ -12,7 +12,7 @@ const links = [
   {
     name: 'A Atlética',
     children: [
-      { name: 'Quem somos', path: '/sobre' },
+      { name: 'Sobre nós', path: '/sobre' },
       { name: 'Gestão 2027', path: '/gestao' },
       { name: 'Organograma', path: '/organograma' },
     ],
