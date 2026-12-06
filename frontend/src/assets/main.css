@@ -1,1 +1,47 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
+
+/* Identidade visual AAAE PUC Minas */
+:root {
+  --aaae-black: #000000;
+  --aaae-wine: #900000;
+  --aaae-red: #FF0000;
+  --aaae-white: #FDFAF5;
+
+  --aaae-gray: #1A1A1A;
+  --aaae-gray-soft: #242424;
+}
+
+/* Configuração de cores e fontes para o Tailwind 4 */
+@theme {
+  --color-aaae-black: #000000;
+  --color-wine: #900000;
+  --color-aaae-red: #FF0000;
+  --color-aaae-white: #FDFAF5;
+  --color-aaae-gray: #1A1A1A;
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Configurações gerais */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--aaae-black);
+  color: var(--aaae-white);
+  font-family: 'Inter', sans-serif;
+}
+
+button,
+a {
+  font: inherit;
+}

@@ -2,8 +2,6 @@
 import { ref } from 'vue'
 import { RouterLink } from 'vue-router'
 
-import '../assets/base.css'
-
 import brasao from '../assets/images/brasao.png'
 
 const menuOpen = ref(false)
