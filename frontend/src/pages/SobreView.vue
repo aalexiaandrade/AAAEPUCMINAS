@@ -61,8 +61,6 @@ import galera2 from '../assets/images/galera2.jpeg'
                 <img :src="galera2" alt="Torcida da Atlética Capetas"
                     class="mx-auto mt-10 h-52 w-full max-w-2xl rounded-lg object-cover" />
             </div>
-
-
         </section>
 
     </main>
