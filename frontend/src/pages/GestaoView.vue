@@ -1,71 +1,85 @@
+
 <script setup lang="ts">
 import galera from '../assets/images/galera.jpeg'
 
+// Fotos da gestão
+import luiz from '../assets/images/gestao/luiz.jpeg'
+import alexia from '../assets/images/gestao/alexia.jpeg'
+import xande from '../assets/images/gestao/xande.jpeg'
+import arthur from '../assets/images/gestao/arthur.jpeg'
+import amanda from '../assets/images/gestao/amanda.jpeg'
+import ana from '../assets/images/gestao/ana.jpeg'
+import giovanna from '../assets/images/gestao/giovanna.jpeg'
+import izabela from '../assets/images/gestao/izabela.jpeg'
+import bruna from '../assets/images/gestao/bruna.jpeg'
+import lucas from '../assets/images/gestao/lucas.jpeg'
+
+
+// Integrantes da gestão
 const integrantes = [
     {
-        nome: 'Luiz',
+        nome: 'Luiz Rocha',
         cargo: 'Presidente',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/presidente.jpg',
+        telefone: '(31) 98282-2000',
+        foto: luiz,
     },
     {
         nome: 'Aléxia Andrade',
         cargo: 'Vice-presidente',
         telefone: '(31) 98271-6174',
-        foto: '/images/gestao/vice-presidente.jpg',
+        foto: alexia,
     },
     {
-        nome: 'Alexandre',
+        nome: 'Alexandre Magno',
         cargo: 'Conselheiro',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/presidente.jpg',
+        telefone: '(37) 99924-9999',
+        foto: xande,
     },
     {
-        nome: 'Borges',
+        nome: 'Arthur Borges',
         cargo: 'Diretoria de Torcida Organizada',
         telefone: '(31) 98271-6174',
-        foto: '/images/gestao/vice-presidente.jpg',
+        foto: arthur,
     },
     {
-        nome: 'Nome do integrante',
-        cargo: 'Diretoria de Rh/Jurídico',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/tesoureiro.jpg',
+        nome: 'Amanda Manganaro',
+        cargo: 'Diretoria de RH/Jurídico',
+        telefone: '(65) 99951-3868',
+        foto: amanda,
     },
     {
-        nome: 'Ana',
+        nome: 'Ana Clara',
         cargo: 'Diretoria de Marketing',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/tesoureiro.jpg',
+        telefone: '(31) 99724-1864',
+        foto: ana,
     },
     {
-        nome: 'Izabela',
-        cargo: 'Diretoria de Financeiro',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/tesoureiro.jpg',
+        nome: 'Izabela Naves',
+        cargo: 'Diretoria Financeira',
+        telefone: '(37) 99724-1864',
+        foto: izabela,
     },
     {
-        nome: 'Victor',
+        nome: 'Giovanna Esper',
         cargo: 'Diretoria de Esportes',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/presidente.jpg',
+        telefone: '(31) 98394-1128',
+        foto: giovanna,
     },
     {
         nome: 'Bruna Melo',
         cargo: 'Diretoria de Eventos',
-        telefone: '(31) 98271-6174',
-        foto: '/images/gestao/vice-presidente.jpg',
+        telefone: '(73) 98394-1128',
+        foto: bruna,
     },
     {
         nome: 'Lucas',
         cargo: 'Diretoria de Produtos',
-        telefone: '(31) 99999-9999',
-        foto: '/images/gestao/tesoureiro.jpg',
+        telefone: '(31) 98394-1128',
+        foto: lucas,
     },
-
 ]
-
 </script>
+
 
 <template>
     <main class="pt-[89px]">
@@ -82,7 +96,7 @@ const integrantes = [
             <!-- Título -->
             <div class="absolute inset-0 flex items-center justify-center px-6">
                 <h1 class="text-4xl font-extrabold tracking-[0.3em] text-aaae-white md:text-5xl">
-                    GESTÃO 2026
+                    GESTÃO 2027
                 </h1>
             </div>
 
@@ -147,10 +161,10 @@ const integrantes = [
                 </p>
 
                 <div class="mt-10 flex justify-center">
-                    <a href="#integrantes"
+                    <RouterLink to="/areas"
                         class="inline-flex items-center justify-center rounded-md bg-wine px-8 py-4 text-sm font-bold uppercase tracking-wider text-aaae-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-aaae-black hover:shadow-lg">
                         Conheça as áreas
-                    </a>
+                    </RouterLink>
                 </div>
 
             </div>

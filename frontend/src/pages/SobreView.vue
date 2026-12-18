@@ -29,33 +29,40 @@ import galera2 from '../assets/images/galera2.jpeg'
 
             <div class="mx-auto max-w-3xl text-center">
 
-                <h2 class="mb-8 text-3xl font-extrabold uppercase text-aaae-red md:text-4xl">
+                <h2 class="mb-8 text-3xl font-extrabold uppercase text-wine md:text-4xl">
                     Quem somos nós?
                 </h2>
 
-                <p class="text-base leading-8 text-aaae-black/80 md:text-lg">
-                    A Associação Atlética de Engenharia e Arquitetura da PUC Minas,
-                    mais conhecida como Capetas, é responsável pela representação
-                    esportiva dos cursos de Engenharia e Arquitetura.
+                <!-- TEXTO INSTITUCIONAL -->
+                <div class="space-y-6 text-center text-base leading-8 text-aaae-black/80 md:text-lg">
 
-                    <br /><br />
+                    <p>
+                        A Associação Atlética Acadêmica de Arquitetura e Engenharia da PUC Minas, 
+                        Capetas, tem como missão fortalecer o esporte universitário, promover a 
+                        integração entre os estudantes e proporcionar experiências que tornam a 
+                        vida acadêmica muito mais do que uma passagem pela universidade.
+                    </p>
 
-                    Desde 2012, construímos uma história marcada por dedicação, conquistas 
-                    e, principalmente, pelo sentimento de pertencimento. Mais do que uma 
-                    associação esportiva, somos uma comunidade que incentiva a participação 
-                    dos estudantes, promove experiências e fortalece os laços que vão além 
-                    da sala de aula.
+                    <p>
+                        Desde 2012, construímos uma história marcada por dedicação, conquistas 
+                        e, principalmente, pelo sentimento de pertencimento. Mais do que uma 
+                        associação esportiva, somos uma comunidade que incentiva a participação 
+                        dos estudantes, promove experiências e fortalece os laços que vão além 
+                        da sala de aula.
+                    </p>
 
-                    <br /><br />
-                    Dentro e fora das competições, carregamos nossas cores com orgulho, 
-                    representando nossa instituição e mostrando que a força da nossa Atlética 
-                    está em cada atleta, associado, membro da bateria, torcida e pessoa que 
-                    faz parte dessa história.
+                    <p>
+                        Dentro e fora das competições, carregamos nossas cores com orgulho, 
+                        representando nossa instituição e mostrando que a força da nossa Atlética 
+                        está em cada atleta, associado, membro da bateria, torcida e pessoa que 
+                        faz parte dessa história.
+                    </p>
 
-                    <br /><br />
+                    <p class="pt-2 font-extrabold text-wine">
+                        Somos tradição, união, competitividade e paixão. Somos Capetas.
+                    </p>
 
-                    <b>Somos tradição, união, competitividade e paixão. Somos a Capetas.</b>
-                </p>
+                 </div>       
 
                 <!-- Imagem -->
                 <img :src="galera2" alt="Torcida da Atlética Capetas"

@@ -68,13 +68,10 @@ import wallpaper from '../assets/images/fundo-capetinha.jpeg'
                 </h3>
 
                 <p class="text-base leading-relaxed text-aaae-white/80">
-                    Fundada em 2013, a AAAE é o órgão oficial de representação esportiva
-                    dos cursos de Engenharia e Arquitetura da PUC Minas, mais conhecida
-                    como Capetas.
-
-                    Ao organizar diversos eventos e campeonatos, nossa Atlética busca
-                    sempre fomentar a vida universitária fora das salas de aula e,
-                    sobretudo, impulsionar o esporte universitário.
+                    Fundada em 2013, a AAAE, a Associação Atlética Acadêmica de Arquitetura e 
+                    Engenharia da PUC Minas, Capetas, tem como missão fortalecer o esporte universitário, promover a 
+                    integração entre os estudantes e proporcionar experiências que tornam a 
+                    vida acadêmica muito mais do que uma passagem pela universidade.
                 </p>
 
                 <button name="Nossa história"></button>
