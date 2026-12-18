@@ -3,6 +3,7 @@ import HomeView from '../pages/HomeView.vue'
 import SobreView from '../pages/SobreView.vue'
 import GestoView from '../pages/GestaoView.vue'
 import AreasView from '../pages/AreasView.vue'
+import OrganogramaView from '../pages/OrganogramaView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -26,6 +27,11 @@ const router = createRouter({
       path: '/areas',
       name: 'áreas',
       component: AreasView,
+    },
+        {
+      path: '/organograma',
+      name: 'organograma',
+      component: OrganogramaView,
     },
   ],
 })
