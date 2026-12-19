@@ -17,7 +17,7 @@ const links = [
       { name: 'Organograma', path: '/organograma' },
     ],
   },
-  { name: 'Esportivo', path: '/modalidades' },
+  { name: 'Esportivo', path: '/esportivo' },
   { name: 'Eventos', path: '/eventos' },
   { name: 'Galeria', path: '/galeria' },
   { name: 'Parcerias', path: '/parcerias' },
