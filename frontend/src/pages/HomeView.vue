@@ -32,14 +32,14 @@ import wallpaper from '../assets/images/fundo-capetinha.jpeg'
             </li>
 
             <li>
-                <strong class="block text-4xl font-extrabold md:text-5xl">40</strong>
+                <strong class="block text-4xl font-extrabold md:text-5xl">17</strong>
                 <span class="mt-2 block text-sm font-semibold uppercase tracking-widest">
                     Modalidades
                 </span>
             </li>
 
             <li>
-                <strong class="block text-4xl font-extrabold md:text-5xl">+300</strong>
+                <strong class="block text-4xl font-extrabold md:text-5xl">+100</strong>
                 <span class="mt-2 block text-sm font-semibold uppercase tracking-widest">
                     Atletas
                 </span>
@@ -68,7 +68,7 @@ import wallpaper from '../assets/images/fundo-capetinha.jpeg'
                 </h3>
 
                 <p class="text-base leading-relaxed text-aaae-white/80">
-                    Fundada em 2013, a AAAE, a Associação Atlética Acadêmica de Arquitetura e 
+                    Fundada em 2012, a AAAE, a Associação Atlética Acadêmica de Arquitetura e 
                     Engenharia da PUC Minas, Capetas, tem como missão fortalecer o esporte universitário, promover a 
                     integração entre os estudantes e proporcionar experiências que tornam a 
                     vida acadêmica muito mais do que uma passagem pela universidade.
